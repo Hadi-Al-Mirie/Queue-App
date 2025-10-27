@@ -1,0 +1,8 @@
+<?php
+
+return [
+    App\Providers\AppServiceProvider::class,
+    App\Providers\BroadcastServiceProvider::class,
+    App\Providers\RateLimiterServiceProvider::class,
+    App\Providers\AuthServiceProvider::class,
+];

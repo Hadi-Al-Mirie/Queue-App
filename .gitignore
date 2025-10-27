@@ -1,0 +1,55 @@
+# --- OS junk
+.DS_Store
+Thumbs.db
+
+# --- Environment (keep .env.example tracked)
+.env
+.env.*
+!.env.example
+.env.backup
+.env.production
+
+# --- Composer / PHP tooling
+/vendor
+composer.phar
+.phpunit.result.cache
+/.phpunit.cache
+.php-cs-fixer.cache
+.php_cs.cache
+.phpactor.json
+
+# --- Laravel storage & cache
+/public/storage
+/storage/*.key
+/storage/logs
+/storage/framework/*
+!/storage/framework/.gitignore
+/storage/debugbar
+/storage/pail
+
+# --- Compiled framework files
+/bootstrap/cache/*.php
+!/bootstrap/cache/.gitignore
+
+# --- Node / Vite
+/node_modules
+/public/hot
+/public/build
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# --- Editors / IDEs
+/.idea
+/.vscode
+/.fleet
+/.nova
+/.zed
+
+# --- Homestead
+Homestead.json
+Homestead.yaml
+
+# --- Auth/keys & misc
+/auth.json
+*.log
